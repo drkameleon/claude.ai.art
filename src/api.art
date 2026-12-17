@@ -98,6 +98,7 @@ define :claudeAPI [
 
         messages: @ blk
         ensure -> is? [:message] messages
+        ensure -> not? empty? messages
 
         ; Build request body
         body: #[
